@@ -1,1 +1,1 @@
-[Check the official Socioboard Wiki - wiki.socioboard.com](wiki.socioboard.com)
+[Check the official Socioboard Wiki - wiki.socioboard.com](http://wiki.socioboard.com)
