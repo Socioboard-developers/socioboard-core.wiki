@@ -1,1 +1,0 @@
-Visit the Official Socioboard Wiki at - wiki.socioboard.com
