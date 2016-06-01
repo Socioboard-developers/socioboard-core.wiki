@@ -32,7 +32,7 @@
 
 <h3> 3.0 </h3>
 
-Socioboard 3.0 is an open-source web application, it is building on .NET Core, so it'll run on windows and cross-platform, In 3.0 we are working on integrating social profiles Facebook and Twitter.
+Socioboard 3.0 is an open-source web application, Socioboard 3.0 will run on windows and Linux, In 3.0 we are working on integrating social profiles Facebook and Twitter.
 
 Planned features : Dashboard, Feeds, smart Inbox, My Task, Compose Message, Publishing, Shareathon.
 
